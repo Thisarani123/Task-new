@@ -1,0 +1,27 @@
+{
+  "agent_name": "HR_Onboarding_Agent",
+  "version": "1.0",
+  "description": "Automates onboarding new employees and syncs with CRM",
+  "endpoints": [
+    {
+      "path": "/agent/start",
+      "method": "POST",
+      "params": ["agent", "params.name"]
+    },
+    {
+      "path": "/agent/workflow/onboard",
+      "method": "POST",
+      "params": ["name", "department"]
+    },
+    {
+      "path": "/agent/query",
+      "method": "POST",
+      "params": ["question"]
+    }
+  ],
+  "linked_agents": ["CRM_Agent"],
+  "deployment": {
+    "port": 8080,
+    "docker": true
+  }
+}

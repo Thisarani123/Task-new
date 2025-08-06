@@ -1,0 +1,10 @@
+HR Onboarding Workflow:
+1. Welcome email sent to new employee
+2. Employee folder created in HR drive
+3. Training session scheduled (Day 1 & Day 3)
+4. IT sets up laptop and email access
+
+CRM Follow-up Rules:
+- If new hire is in Sales/Marketing → Add to CRM as "Internal Champion"
+- Send welcome message from Sales Lead
+- Schedule intro call with Product Team
